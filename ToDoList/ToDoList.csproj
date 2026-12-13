@@ -10,9 +10,7 @@
 
     <ItemGroup>
       <Folder Include="Controls\" />
-      <Folder Include="Data\" />
       <Folder Include="Forms\" />
-      <Folder Include="Models\" />
     </ItemGroup>
 
     <ItemGroup>
